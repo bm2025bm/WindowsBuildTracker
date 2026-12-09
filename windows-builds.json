@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T05:47:40Z",
+  "updatedAt": "2026-12-09T19:33:20Z",
   "source": "learn.microsoft.com/windows/release-health",
-  "buildCount": 1696,
+  "buildCount": 1711,
   "builds": [
     {
       "build": "10240.16405",
@@ -3002,6 +3002,14 @@
       "month": 3,
       "type": "OOB",
       "kb": "KB4015438"
+    },
+    {
+      "build": "14393.9782",
+      "major": 14393,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5134786"
     },
     {
       "build": "15063.1029",
@@ -6052,6 +6060,14 @@
       "kb": "KB5136490"
     },
     {
+      "build": "17763.9623",
+      "major": 17763,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5134640"
+    },
+    {
       "build": "17763.973",
       "major": 17763,
       "year": 2020,
@@ -8844,6 +8860,14 @@
       "kb": "KB5136493"
     },
     {
+      "build": "19044.7940",
+      "major": 19044,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5134642"
+    },
+    {
       "build": "19045.2130",
       "major": 19045,
       "year": 2022,
@@ -9586,6 +9610,14 @@
       "month": 11,
       "type": "OOB",
       "kb": "KB5136493"
+    },
+    {
+      "build": "19045.7940",
+      "major": 19045,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5134642"
     },
     {
       "build": "20348.1006",
@@ -10426,6 +10458,14 @@
       "month": 11,
       "type": "OOB",
       "kb": "KB5136487"
+    },
+    {
+      "build": "20348.6016",
+      "major": 20348,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5133464"
     },
     {
       "build": "20348.617",
@@ -12172,6 +12212,30 @@
       "kb": "KB5131087"
     },
     {
+      "build": "22631.7714",
+      "major": 22631,
+      "year": 2026,
+      "month": 11,
+      "type": "OOB",
+      "kb": "KB5136483"
+    },
+    {
+      "build": "26100.10185",
+      "major": 26100,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5135659"
+    },
+    {
+      "build": "26100.10248",
+      "major": 26100,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5135566"
+    },
+    {
       "build": "26100.1742",
       "major": 26100,
       "year": 2024,
@@ -12450,6 +12514,22 @@
       "month": 11,
       "type": "OOB",
       "kb": "KB5136489"
+    },
+    {
+      "build": "26100.33917",
+      "major": 26100,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5134633"
+    },
+    {
+      "build": "26100.34029",
+      "major": 26100,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5134635"
     },
     {
       "build": "26100.3403",
@@ -12988,6 +13068,22 @@
       "kb": "KB5132057"
     },
     {
+      "build": "26200.10185",
+      "major": 26200,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5135659"
+    },
+    {
+      "build": "26200.10248",
+      "major": 26200,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5135566"
+    },
+    {
       "build": "26200.6584",
       "major": 26200,
       "year": 2025,
@@ -13332,6 +13428,22 @@
       "kb": "KB5132057"
     },
     {
+      "build": "26300.10185",
+      "major": 26300,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5135659"
+    },
+    {
+      "build": "26300.10248",
+      "major": 26300,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5135566"
+    },
+    {
       "build": "26300.9457",
       "major": 26300,
       "year": 2026,
@@ -13570,6 +13682,14 @@
       "month": 11,
       "type": "Preview",
       "kb": "KB5132265"
+    },
+    {
+      "build": "28000.3779",
+      "major": 28000,
+      "year": 2026,
+      "month": 12,
+      "type": "Standard",
+      "kb": "KB5135564"
     }
   ]
 }
